@@ -56,3 +56,10 @@ From a terminal, the GUI is `python app.py` and the text version is `python jarv
 - **Built-in commands handled in code over leaving everything to the model:** commands such as `/remember` and `/schedule` are parsed deterministically, so they always work instead of depending on the model interpreting them correctly.
 - **A safe calculator over Python `eval`:** arithmetic is evaluated without executing arbitrary code, so a calculation can never run something unintended.
 - **A one-click launcher over manual setup only:** finding Python, starting Ollama and downloading the model are automated, so the assistant is usable by someone who has never used a terminal.
+
+## Troubleshooting
+
+- If Jarvis does not reply, make sure Ollama is running and the configured model is installed, then restart Jarvis.
+- To back up your saved facts, tasks and history, copy `data/memory.json` to a safe place. To restore it, put the copy back in the `data` folder while Jarvis is closed.
+
+
